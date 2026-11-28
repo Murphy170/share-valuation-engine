@@ -18,6 +18,8 @@ The core output, for each share on a watchlist, is a statement of the form:
 - Quality and risk measures: volatility, beta, maximum drawdown, Piotroski F-score, Altman Z-score
 - A scheduled daily run and a simple results dashboard
 
+**Current watchlist:** seven ASX holdings: three companies (CBA, MFG, SFR) and four ETFs (NDQ, STW, VAP, VDHG). ETFs receive risk analysis only; valuation models and quality scores apply to the companies.
+
 **Out of scope**
 - Options pricing and trading
 - Automated buying or selling
@@ -44,6 +46,7 @@ The core output, for each share on a watchlist, is a statement of the form:
 
 - **Data quality.** The `yfinance` library is free but unofficial and occasionally breaks. ASX fundamental data is patchier than US data. Mitigation: isolate all data access in one module so the source can be replaced.
 - **Model risk.** DDM is unsuitable for companies that pay little or no dividend; DCF is highly sensitive to terminal growth and discount rate assumptions. Mitigation: report ranges, not single values.
+- **Ticker changes.** Magellan (MFG) is due to be renamed Barrenjoey Group (BJY); the watchlist must be updated when the new code takes effect.
 - **Market efficiency.** Public-information models are unlikely to produce consistent excess returns. The tool's value lies in disciplined analysis and risk awareness.
 
 ## Disclaimer

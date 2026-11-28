@@ -1,8 +1,8 @@
-ticker
-WES.AX
-CBA.AX
-BHP.AX
-TLS.AX
-AAPL
-MSFT
-KO
+ticker,type,name
+CBA.AX,company,Commonwealth Bank of Australia
+MFG.AX,company,Magellan Financial Group
+SFR.AX,company,Sandfire Resources
+NDQ.AX,etf,BetaShares Nasdaq 100 ETF
+STW.AX,etf,SPDR S&P/ASX 200 Fund
+VAP.AX,etf,Vanguard Australian Property Securities Index ETF
+VDHG.AX,etf,Vanguard Diversified High Growth Index ETF

@@ -18,15 +18,17 @@ pytest                            # run the tests
 
 ## Choose your shares
 
-Edit `watchlist.csv`, one ticker per line. ASX shares end in `.AX` (for example `WES.AX`); US shares use their plain ticker (for example `AAPL`). The included list is an example only.
+Edit `watchlist.csv`. Each row has a ticker, a type (`company` or `etf`) and a name. ASX tickers end in `.AX` (for example `CBA.AX`); US tickers are written plainly (for example `AAPL`).
+
+Every holding receives the risk analysis. Valuation models (DDM, DCF) and quality scores apply only to rows of type `company`, because an ETF is a basket of companies rather than a business with its own dividends and cash flows.
 
 ## Example output (demo data)
 
 ```
        market  last_price annual_return annual_volatility  beta max_drawdown
 ticker
-WES.AX    ASX       94.66         13.0%             26.9%  1.23       -40.8%
-AAPL       US       29.23        -10.1%             29.5%  1.41       -72.4%
+CBA.AX    ASX       94.66         13.0%             26.9%  1.23       -40.8%
+NDQ.AX    ASX       29.23        -10.1%             29.5%  1.41       -72.4%
 ```
 
 ## Disclaimer
